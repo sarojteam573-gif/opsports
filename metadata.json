@@ -1,0 +1,6 @@
+{
+  "name": "12PRO FF INDIA",
+  "description": "Free Fire tournament PWA with free entry matches, registration, live match rooms, and player history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
